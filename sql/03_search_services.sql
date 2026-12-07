@@ -3,6 +3,7 @@
 -- retrieve everything it indexed, so the split is in the source query and in the grants.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- Cortex Search over HR documents ran in production. The split by audience here is the design I recommend.
 
 
 USE ROLE PLATFORM_ENGINEER;

@@ -1,6 +1,7 @@
 -- Roles, schemas, and who may call the AI features.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- Roles by cost center and domain ran in production on platforms I built. The script is a rewrite with invented names.
 
 
 USE ROLE SECURITYADMIN;

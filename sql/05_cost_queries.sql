@@ -3,6 +3,7 @@
 -- they are recent and their columns have changed between releases.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- The warehouse review and resource monitors ran in production. The AI usage queries are written from the documentation.
 
 
 -- 1. Credits by warehouse in the last 30 days, with the share used outside working hours.

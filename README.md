@@ -2,7 +2,7 @@
 
 How I put AI in front of governed data on Snowflake: access first, then the definition, then the assistant, then the evaluation and the bill. What to do, what to avoid, and why, with examples from three business domains: people (HR), supply chain, and field operations.
 
-This is a guide and a set of SQL scripts. It was written in December 2026, and every product claim was checked against the Snowflake documentation on that date. The scripts were written against that documentation. Run them in a development account first.
+This is a guide and a set of SQL scripts. It was written in December 2026, and every product claim was checked against the Snowflake documentation on that date. The designs ran in production on platforms I built. The scripts are a rewrite with invented names, and the section "What ran in production" says which parts come from the documentation.
 
 ## Who this is for
 
@@ -60,6 +60,19 @@ The scripts in [`sql/`](sql/) implement what the chapters describe. [`eval/golde
 | Resource monitors, account usage review of warehouses | Production |
 | Budgets and per user quotas for AI credits | Studied |
 | Policy inheritance in Cortex Search, tag based masking | Studied |
+
+## What ran in production
+
+None of the scripts is a copy of company code. Each is a rewrite with invented names, so adapt it to your account and run it in a development account first.
+
+| Script | What ran in production | What is written from the documentation |
+|---|---|---|
+| `00_roles_and_grants.sql` | Roles by cost center and domain, grants as code | Taking the Cortex role back from `PUBLIC` |
+| `01_people_policies.sql` | Masking on personal data and row access by manager | |
+| `02_semantic_view_headcount.sql` | The headcount definition, with its synonyms and verified query, as a YAML semantic model | The semantic view form of it |
+| `03_search_services.sql` | Cortex Search over more than 2,000 HR documents | The split into two services by audience |
+| `04_agent.sql` | Cortex Agents on top of Analyst and Search, on the HR assistant | The `CREATE AGENT` specification |
+| `05_cost_queries.sql` | The warehouse review and resource monitors | The AI usage views |
 
 ## Names that changed
 

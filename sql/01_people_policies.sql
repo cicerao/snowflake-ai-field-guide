@@ -1,6 +1,7 @@
 -- People (HR): the tables, a masking policy, and row access by manager.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- Masking on personal data and row access by manager ran in production. The script is a rewrite with invented names.
 
 
 USE ROLE PLATFORM_ENGINEER;

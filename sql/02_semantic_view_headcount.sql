@@ -2,6 +2,7 @@
 -- My production model was a YAML semantic model. This is the same definition in the current form.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- The definition ran in production. Its semantic view form is written from the documentation.
 
 
 USE ROLE PLATFORM_ENGINEER;

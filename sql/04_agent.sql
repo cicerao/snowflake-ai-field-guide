@@ -3,6 +3,7 @@
 -- how to name the warehouse that runs the Analyst tool's SQL before you run this.
 -- Written against the Snowflake documentation, December 2026.
 -- Run it in a development account first.
+-- Cortex Agents on top of Analyst and Search ran in production. This specification is written from the documentation.
 
 
 USE ROLE PLATFORM_ENGINEER;
