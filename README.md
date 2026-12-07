@@ -30,7 +30,7 @@ I have run Snowflake in production since 2021, on two platforms.
 
 On the first, an industrial group's data platform that I built and ran for six years, I designed the access model: roles by cost center and domain, masking on personal data, and row access by manager, so that one pipeline served each manager at their own scope. On top of it I built an HR assistant with Cortex Analyst over a semantic model I wrote and Cortex Search over more than 2,000 HR documents. It answered more than 200 questions a week in under a minute. The same questions used to take three to four days. The hard part was getting HR and operations to agree on what headcount means.
 
-On the second, a forestry and manufacturing group, I built the platform on Snowflake as its one engineer, and I put Claude in front of it through a Model Context Protocol server I wrote in Python. More than 40 people ask questions of their own data today, and an evaluation set reruns before any prompt, skill, or model change ships.
+On the second, a forestry and manufacturing group, I built the platform on Snowflake as its one engineer, and I put Claude in front of it through a Model Context Protocol server I wrote in Python. It launched with more than 40 users, and more than 50 people use it every week now. An evaluation set reruns before any prompt, skill, or model change ships.
 
 The cost chapter comes from one review on the first platform: warehouses created by other teams were running around the clock with no business reason. I went through them one by one, and their cost fell 70 percent.
 
