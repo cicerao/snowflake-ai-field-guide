@@ -14,7 +14,7 @@ An architect or lead engineer who has been asked for "an assistant on top of our
 
 ## The short version
 
-Six positions I hold. Each one has a chapter behind it.
+Seven positions I hold. Each one has a chapter behind it.
 
 1. **Access is settled before any AI object exists.** Roles by domain, row access policies and masking policies on the base tables. The assistant inherits them or it does not ship.
 2. **The definition is a database object with an owner.** A semantic view holds the metric, its synonyms, and the verified question. The department head signs the definition, and the platform team writes the SQL.
@@ -22,6 +22,7 @@ Six positions I hold. Each one has a chapter behind it.
 4. **An agent is a list of tools with a budget.** The model plans and narrates. The number comes from SQL, the passage comes from the index, and any action goes through a person.
 5. **No change ships without the evaluation set.** Questions with expected values computed from the source, including questions where the right answer is a refusal.
 6. **AI spend is reviewed like warehouse spend.** By query, on a schedule, with a named owner per agent.
+7. **It is delivered when people use it without me.** The first use case is chosen by the decision it serves, and the result is measured in the business.
 
 ## Where these positions come from
 
@@ -43,6 +44,7 @@ The cost chapter comes from one review on the first platform: warehouses created
 | 4 | [Evaluation](guide/04-evaluation.md) | What a golden set contains and when it runs |
 | 5 | [Cost](guide/05-cost.md) | Warehouses, AI credits, budgets, and the monthly review |
 | 6 | [Three domains](guide/06-three-domains.md) | The same rules applied to people, supply chain, and field operations |
+| 7 | [Adoption and impact](guide/07-adoption.md) | How an assistant gets used, and how to show what it changed |
 
 The scripts in [`sql/`](sql/) implement what the chapters describe. [`eval/golden.yaml`](eval/golden.yaml) is the evaluation set for the HR example.
 
