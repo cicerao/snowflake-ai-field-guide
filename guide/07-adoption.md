@@ -18,7 +18,13 @@ On the platform I run today, production and operations reported two numbers for 
 
 I keep the questions people ask and read them as product signal. What repeats becomes a new screen or a dashboard. A question nobody could answer points to a missing definition or a missing source, and that goes on the backlog with the name of the person who asked.
 
-One question I still remember from the HR assistant: the full history of an employee with more than 20 years at the company, every change of role and of salary. The assistant told that story in minutes. It is also a question about one person's pay, so the masking policy decided who could ask it.
+One question I still remember from the HR assistant. A manager asked HR for the full history of an employee with more than 20 years at the company: every change of role and of salary. They needed it for an audit and for a salary review before a promotion. That used to take weeks, and part of the answer was a guess. The assistant told the whole story in minutes. It is also a question about one person's pay, so the masking policy decided who could ask it.
+
+## Let it spread from person to person
+
+That assistant started with more than 20 people in HR. Forestry was the second area to ask for it. There was no rollout plan behind that. One person showed another, they saw the value, and the ideas for the next uses came from them. More than 50 people ended up using it every week.
+
+I take two things from that. The first group has to be people with a real question to answer that week. And the next use case should come from a user, because a use case someone asked for arrives with its own sponsor.
 
 ## Teach
 
