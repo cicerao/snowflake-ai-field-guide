@@ -18,6 +18,8 @@ On the platform I run today, production and operations reported two numbers for 
 
 I keep the questions people ask and read them as product signal. What repeats becomes a new screen or a dashboard. A question nobody could answer points to a missing definition or a missing source, and that goes on the backlog with the name of the person who asked.
 
+One question I still remember from the HR assistant: the full history of an employee with more than 20 years at the company, every change of role and of salary. The assistant told that story in minutes. It is also a question about one person's pay, so the masking policy decided who could ask it.
+
 ## Teach
 
 I trained the developers and the business users on Claude on the platform I run today, and I have trained more than 300 business users across my projects. Before that I taught official courses to more than 1,000 students. A person who understands why the assistant refused a question trusts the answers it does give.
