@@ -22,7 +22,9 @@ One question I still remember, from the HR assistant on the platform I ran for s
 
 ## Let it spread from person to person
 
-The assistant I run today started with more than 20 people in HR. Forestry was the second area to ask for it. There was no rollout plan behind that. One person showed another, they saw the value, and the ideas for the next uses came from them. It had more than 40 users at launch and in the weeks after. More than 50 people use it every week now.
+That HR assistant started with more than 20 people in HR. Forestry was the second area to ask for one. There was no rollout plan behind that. One person showed another, they saw the value, and the ideas for the next uses came from them.
+
+The assistant I run today had more than 40 users at launch and in the weeks after. More than 50 people use it every week now.
 
 I take two things from that. The first group has to be people with a real question to answer that week. And the next use case should come from a user, because a use case someone asked for arrives with its own sponsor.
 
